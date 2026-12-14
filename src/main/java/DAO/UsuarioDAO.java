@@ -22,9 +22,9 @@ public class UsuarioDAO implements IntefaceUsuarioDAO{
         
          List<Usuario> usuarios = new ArrayList<>();
          
+         Connection con = Conexion.Conexion.getConexion();  // Objeto con la conexion a la bd
          PreparedStatement ps;  // Objeto que nos ayuda a preparar y ejecutar la consulta sql
          ResultSet rs;          // objeto que nos ayuda a recibir  la consulta sql
-         Connection con = Conexion.Conexion.getConexion();  // Objeto con la conexion a la bd
          String consultaSql = "SELECT * FROM Usuario ORDER BY id";
          
          try {
